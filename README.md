@@ -9,9 +9,12 @@ The main story is told [here](https://github.com/ufnalski/as5600_speed_position_
 
 ![MT6701 SSI enabled](/Assets/Images/mt6701_ssi_enabled.jpg)
 
-# Tools and materials
+# Tools and materials used
 * [UV curing solder mask ink](https://allegro.pl/listing?string=uvh900) (Mechanic)
 * [UV curing lamp L1 Pro](https://allegro.pl/listing?string=%22Mechanic%20L1%20Pro%22) (Mechanic)
+
+# Tools not tested yet
+* [MT6701_ConfigTool](https://github.com/DigitalAllianceStudio/MT6701_ConfigTool) (Digital Alliance Studio)
 
 # Missing files?
 Don't worry. Just log in to MyST and hit Alt-K to generate /Drivers/CMCIS/ and /Drivers/STM32L4xx_HAL_Driver/ based on the .ioc file. After a couple of seconds your project will be ready for building.

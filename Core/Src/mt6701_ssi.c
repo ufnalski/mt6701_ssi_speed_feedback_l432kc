@@ -16,7 +16,9 @@ uint32_t ssi_data_for_validation;
 uint8_t crc6ssi(uint32_t _data, uint8_t _n_of_bits)
 {
 	while (_n_of_bits--)
+	{
 		_data = _data & 0x80000000 ? (_data << 1) ^ 0x0c000000 : _data << 1; // x^6 + x + 1
+	}
 	return _data >> 26;
 }
 
